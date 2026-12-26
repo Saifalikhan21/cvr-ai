@@ -1,0 +1,30 @@
+{
+  "project_name": "Riverside Commercial Office Development",
+  "project_ref": "RC-2024-001",
+  "client": "Riverside Developments Ltd",
+  "location": "Dublin 2, Ireland",
+  "sector": "Commercial Office",
+  "contract_value": 14900000,
+  "currency": "EUR",
+  "project_start_date": "2024-03-01",
+  "expected_completion_date": "2026-06-30",
+  "current_reporting_month": "2025-09",
+  "prepared_by": "Saif Ali Khan BSc MRICS",
+  "reporting_period": "Month 19 of 28",
+  "cost_headings": [
+    "Substructure",
+    "Superstructure / Frame",
+    "Envelope / Cladding",
+    "Internal Walls & Partitions",
+    "Doors",
+    "Ceiling & Floor Finishes",
+    "Mechanical (HVAC)",
+    "Electrical",
+    "Lifts",
+    "External Works",
+    "Preliminaries",
+    "Design Fees",
+    "Contingency",
+    "OH&P"
+  ]
+}
